@@ -1,3 +1,6 @@
 asdasdasd
 qweqwe
+<<<<<<< HEAD
 asdasd
+=======
+>>>>>>> ai
